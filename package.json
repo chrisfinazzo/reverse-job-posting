@@ -29,7 +29,7 @@
     ">= 0.25%"
   ],
   "devDependencies": {
-    "cssnano": "^8.0.2",
+    "cssnano": "^10.2.0",
     "netlify-plugin-csp-generator": "^1.6.1",
     "postcss": "^8.5.23",
     "postcss-cli": "^11.0.1",
