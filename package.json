@@ -23,13 +23,13 @@
   },
   "license": "MIT",
   "dependencies": {
-    "@11ty/eleventy": "^3.1.5"
+    "@11ty/eleventy": "^3.2.0"
   },
   "browserslist": [
     ">= 0.25%"
   ],
   "devDependencies": {
-    "cssnano": "^8.0.2",
+    "cssnano": "^10.2.0",
     "postcss": "^8.5.23",
     "postcss-cli": "^11.0.1",
     "postcss-import": "^16.1.1"
